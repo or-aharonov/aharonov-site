@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>משפחת אהרונוב | צילום, הדפסה ופיתוח אתרים</title>
-<meta name="description" content="שלושה עסקים משפחתיים, שנים של ניסיון: הפקות 9.9 לצילום אירועים, PIC4YOU להדפסה בעיצוב אישי, ו-TalPress לפיתוח אתרי וורדפרס.">
+<meta name="description" content="ארבעה עסקים משפחתיים, שנים של ניסיון: הפקות 9.9 לצילום אירועים, PIC4YOU להדפסה בעיצוב אישי, MagnetCenter לציוד לצלמים ו-TalPress לפיתוח אתרי וורדפרס.">
 <link rel="canonical" href="https://aharonov.co.il/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="משפחת אהרונוב | צילום, הדפסה ופיתוח אתרים">
-<meta property="og:description" content="הפקות 9.9 · PIC4YOU · TalPress — שלושה עסקים משפחתיים במקום אחד.">
+<meta property="og:description" content="הפקות 9.9 · PIC4YOU · MagnetCenter · TalPress — ארבעה עסקים משפחתיים במקום אחד.">
 <meta property="og:url" content="https://aharonov.co.il/">
 <meta name="theme-color" content="#14110f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110f'/%3E%3Ctext x='32' y='45' font-size='38' font-family='Georgia,serif' text-anchor='middle' fill='%23e8c88a'%3EA%3C/text%3E%3C/svg%3E">
@@ -21,7 +21,7 @@
   :root{
     --ink:#14110f; --ink-2:#1d1916; --paper:#f6f1e9; --paper-2:#ece5d8;
     --muted:#625a51; --gold:#e8c88a; --line:rgba(20,17,15,.12); --line-strong:#857b70;
-    --c-photo:#c8452d; --c-print:#1f7a6d; --c-web:#3a4fd1;
+    --c-photo:#c8452d; --c-print:#1f7a6d; --c-web:#3a4fd1; --c-supply:#9a5400;
     --radius:20px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -34,6 +34,9 @@
   :focus-visible{outline:3px solid var(--c-web);outline-offset:3px}
   header.hero :focus-visible,footer :focus-visible{outline-color:var(--gold)}
 
+  .wa{width:1.2em;height:1.2em;fill:currentColor;flex:none}
+  .wa-label{display:inline-flex;align-items:center;gap:.45rem;direction:ltr;font-weight:500;color:var(--ink)}
+  .contact-item .wa-label,.contact-item .wa-label span{color:var(--ink)}
   .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 
   /* skip link */
@@ -84,7 +87,7 @@
   .card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(20,17,15,.35)}
   .card:nth-child(even){direction:ltr}
   .card:nth-child(even) > *{direction:rtl}
-  .card.photo{--accent:var(--c-photo)} .card.print{--accent:var(--c-print)} .card.web{--accent:var(--c-web)}
+  .card.photo{--accent:var(--c-photo)} .card.print{--accent:var(--c-print)} .card.supply{--accent:var(--c-supply)} .card.web{--accent:var(--c-web)}
   .card-main{padding:clamp(28px,4vw,52px)}
   .tag{display:inline-block;font-size:.85rem;font-weight:500;color:color-mix(in srgb,var(--accent) 78%,black);background:color-mix(in srgb,var(--accent) 10%,white);padding:5px 14px;border-radius:999px;margin-bottom:18px}
   .card h3{font-family:'Frank Ruhl Libre',serif;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15}
@@ -145,6 +148,7 @@
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="wa-icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52s.198-.298.298-.497c.099-.198.05-.371-.025-.52s-.669-1.612-.916-2.207c-.242-.579-.487-.5-.669-.51a13 13 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074s2.096 3.2 5.077 4.487c.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413s.248-1.289.173-1.413c-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.82 11.82 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.9 11.9 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 0 0-3.48-8.413"/></symbol></svg>
 
 <a class="skip" href="#main">דלג לתוכן הראשי</a>
 
@@ -160,8 +164,8 @@
     </nav>
     <div class="hero-body" id="top">
       <p class="eyebrow">עסקים משפחתיים</p>
-      <h1>שלושה עסקים. <br>משפחה אחת. <span class="accent">סטנדרט אחד.</span></h1>
-      <p class="lead">מצילום אירועים בלתי נשכחים, דרך הדפסת זכרונות על עץ וזכוכית, ועד אתרים ואוטומציות שעובדים בשבילכם. כל עסק עומד בפני עצמו, וכולם נבנו על אותה גישה: שירות אישי ועבודה נקייה.</p>
+      <h1>ארבעה עסקים. <br>משפחה אחת. <span class="accent">סטנדרט אחד.</span></h1>
+      <p class="lead">מצילום אירועים בלתי נשכחים, דרך הדפסת זכרונות על עץ וזכוכית, ציוד מקצועי לצלמים, ועד אתרים ואוטומציות שעובדים בשבילכם. כל עסק עומד בפני עצמו, וכולם נבנו על אותה גישה: שירות אישי ועבודה נקייה.</p>
       <div class="cta">
         <a class="btn btn-gold" href="#businesses">להכיר את העסקים</a>
         <a class="btn btn-ghost" href="#contact">דברו איתנו</a>
@@ -181,7 +185,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <h2 id="businesses-title">העסקים שלנו</h2>
-        <p>שלושה תחומים, שלוש כתובות. בחרו את זו שמתאימה למה שאתם מחפשים.</p>
+        <p>ארבעה תחומים, ארבע כתובות. בחרו את זו שמתאימה למה שאתם מחפשים.</p>
       </div>
 
       <div class="cards">
@@ -193,7 +197,7 @@
             <p>הבית לצילום אירוע בלתי נשכח. צוות צלמים מנוסה, עם התמחות בצילום בתנאי תאורה קשים, בראשות הבעלים והצלם עומרי אהרונוב. ממוקמים ברחובות.</p>
             <div class="links">
               <a class="btn btn-solid" href="https://www.99p.co.il/" target="_blank" rel="noopener">לאתר הפקות 9.9<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
-              <a class="btn btn-line" href="https://wa.link/4thke8" target="_blank" rel="noopener">הצעת מחיר בוואטסאפ<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
+              <a class="btn btn-line" href="https://wa.link/4thke8" target="_blank" rel="noopener"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span><span class="sr-only"> עם הפקות 9.9 (נפתח בלשונית חדשה)</span></a>
             </div>
           </div>
           <div class="card-side">
@@ -215,7 +219,7 @@
             <p>הופכים תמונות למתנות: הדפסה על בלוקי עץ, זכוכית וקנבס, עם מארזים לחגים, ימי הולדת ואירועים. מזמינים אונליין, במחירים שמפתיעים.</p>
             <div class="links">
               <a class="btn btn-solid" href="https://www.pic4you.co.il/" target="_blank" rel="noopener">לחנות PIC4YOU<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
-              <a class="btn btn-line" href="mailto:info@pic4you.co.il">info@pic4you.co.il</a>
+              <a class="btn btn-line" href="https://wa.me/972552929114" target="_blank" rel="noopener"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span><span class="sr-only"> עם PIC4YOU (נפתח בלשונית חדשה)</span></a>
             </div>
           </div>
           <div class="card-side">
@@ -229,6 +233,28 @@
           </div>
         </article>
 
+        <!-- magnetcenter -->
+        <article class="card supply reveal" aria-labelledby="biz-magnetcenter">
+          <div class="card-main">
+            <span class="tag">ציוד וחומרים לצלמים</span>
+            <h3 id="biz-magnetcenter">MagnetCenter<small lang="en">MAGNETCENTER.CO.IL</small></h3>
+            <p>המרכז הראשי לחומרי מגנטים וציוד נלווה לצלמים. מדפסות, סלילי הדפסה, נייר מגנטים ואביזרים, עם משלוחים לכל הארץ ושירות SOS לצלמי מגנטים.</p>
+            <div class="links">
+              <a class="btn btn-solid" href="https://www.magnetcenter.co.il/" target="_blank" rel="noopener">לחנות MagnetCenter<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
+              <a class="btn btn-line" href="https://wa.link/m4gulk" target="_blank" rel="noopener"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span><span class="sr-only"> עם MagnetCenter (נפתח בלשונית חדשה)</span></a>
+            </div>
+          </div>
+          <div class="card-side">
+            <h4>מה תמצאו בחנות</h4>
+            <ul>
+              <li>מדפסות תמונה ומארזי הגנה למדפסות</li>
+              <li>סלילי הדפסה, נייר מגנטים ואלבומים</li>
+              <li>בלוקי עץ וזכוכית, וכלי חיתוך</li>
+              <li>ציוד יד שנייה ושירות SOS לצלמי מגנטים</li>
+            </ul>
+          </div>
+        </article>
+
         <!-- talpress -->
         <article class="card web reveal" aria-labelledby="biz-talpress">
           <div class="card-main">
@@ -237,7 +263,7 @@
             <p>פיתוח וורדפרס מאז 2010: אתרי תדמית, חנויות ווקומרס ואוטומציות לעסקים, בלי תבניות גנריות. מהאפיון ועד התחזוקה השוטפת, עם ליווי אישי.</p>
             <div class="links">
               <a class="btn btn-solid" href="https://www.talpress.co.il/" target="_blank" rel="noopener">לאתר TalPress<span class="sr-only"> (נפתח בלשונית חדשה)</span></a>
-              <a class="btn btn-line" href="https://wa.link/gizn3i" target="_blank" rel="noopener">התחילו שיחה<span class="sr-only"> בוואטסאפ עם TalPress (נפתח בלשונית חדשה)</span></a>
+              <a class="btn btn-line" href="https://wa.link/gizn3i" target="_blank" rel="noopener"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span><span class="sr-only"> עם TalPress (נפתח בלשונית חדשה)</span></a>
             </div>
           </div>
           <div class="card-side">
@@ -261,7 +287,7 @@
       </div>
       <div class="reveal">
         <p>אצלנו מדברים עם מי שעושה את העבודה. בין אם אתם מזמינים צלם לחתונה, בלוק עץ עם תמונה של הילדים או אתר חדש לעסק, תקבלו יחס אישי, תקשורת ישירה ותוצאה שאנחנו מוכנים לחתום עליה.</p>
-        <p>שלושת העסקים פועלים באופן עצמאי, כל אחד עם האתר, המוצרים והשירות שלו. הדף הזה הוא נקודת הכניסה: בחרו את מה שמתאים לכם, ואנחנו כבר נדאג לשאר.</p>
+        <p>ארבעת העסקים פועלים באופן עצמאי, כל אחד עם האתר, המוצרים והשירות שלו. הדף הזה הוא נקודת הכניסה: בחרו את מה שמתאים לכם, ואנחנו כבר נדאג לשאר.</p>
       </div>
     </div>
   </section>
@@ -277,9 +303,13 @@
           <div><strong>הפקות 9.9</strong><span>צילום אירועים והפקות</span></div>
           <span class="num">050-941-5772</span>
         </a>
-        <a class="contact-item" href="mailto:info@pic4you.co.il">
-          <div><strong>PIC4YOU</strong><span>הדפסה בעיצוב אישי</span></div>
-          <span class="num">info@pic4you.co.il</span>
+        <a class="contact-item" href="https://wa.me/972552929114" target="_blank" rel="noopener">
+          <div><strong>PIC4YOU</strong><span>הדפסה בעיצוב אישי<span class="sr-only"> (נפתח בלשונית חדשה)</span></span></div>
+          <span class="wa-label"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span></span>
+        </a>
+        <a class="contact-item" href="https://wa.link/m4gulk" target="_blank" rel="noopener">
+          <div><strong>MagnetCenter</strong><span>ציוד וחומרים לצלמים<span class="sr-only"> (נפתח בלשונית חדשה)</span></span></div>
+          <span class="wa-label"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span></span>
         </a>
         <a class="contact-item" href="tel:0732379090">
           <div><strong>TalPress</strong><span>פיתוח אתרים ואוטומציות</span></div>
