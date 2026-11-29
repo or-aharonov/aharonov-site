@@ -100,7 +100,12 @@
   .btn-line:hover{border-color:var(--accent);color:var(--accent)}
   .card-side{background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 92%,black),color-mix(in srgb,var(--accent) 60%,black));
              color:#fff;padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
-  .card-side::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;border:1px solid rgba(255,255,255,.18);inset-inline-end:-80px;bottom:-90px;box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 80px rgba(255,255,255,.03)}
+  .card-side::before{content:"";position:absolute;inset:0;pointer-events:none;background:var(--art) no-repeat left -1rem center/auto 100%;-webkit-mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 72%);mask-image:linear-gradient(to right,#000 0,#000 30%,transparent 72%)}
+  .card.photo .card-side{--art:url(assets/lens.svg)}
+  .card.print .card-side{--art:url(assets/magnet-block.svg)}
+  .card.supply .card-side{--art:url(assets/printer.svg)}
+  .card.web .card-side{--art:url(assets/code.svg)}
+  .card-side>*{position:relative;z-index:1}
   .card-side h4{font-size:.9rem;font-weight:700;margin-bottom:16px}
   .card-side ul{list-style:none;display:grid;gap:11px;position:relative;z-index:1}
   .card-side li{display:flex;gap:11px;align-items:flex-start}
@@ -159,7 +164,6 @@
       <ul>
         <li><a href="#businesses">העסקים</a></li>
         <li><a href="#about">אודות</a></li>
-        <li><a href="#contact">יצירת קשר</a></li>
       </ul>
     </nav>
     <div class="hero-body" id="top">
@@ -168,7 +172,6 @@
       <p class="lead">מצילום אירועים בלתי נשכחים, דרך הדפסת זכרונות על עץ וזכוכית, ציוד מקצועי לצלמים, ועד אתרים ואוטומציות שעובדים בשבילכם. כל עסק עומד בפני עצמו, וכולם נבנו על אותה גישה: שירות אישי ועבודה נקייה.</p>
       <div class="cta">
         <a class="btn btn-gold" href="#businesses">להכיר את העסקים</a>
-        <a class="btn btn-ghost" href="#contact">דברו איתנו</a>
       </div>
     </div>
   </div>
@@ -292,32 +295,6 @@
     </div>
   </section>
 
-  <section id="contact" aria-labelledby="contact-title">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <h2 id="contact-title">יצירת קשר</h2>
-        <p>בחרו את העסק הרלוונטי ופנו ישירות. מחכים לשמוע מכם.</p>
-      </div>
-      <div class="contact-list reveal">
-        <a class="contact-item" href="tel:0509415772">
-          <div><strong>הפקות 9.9</strong><span>צילום אירועים והפקות</span></div>
-          <span class="num">050-941-5772</span>
-        </a>
-        <a class="contact-item" href="https://wa.me/972552929114" target="_blank" rel="noopener">
-          <div><strong>PIC4YOU</strong><span>הדפסה בעיצוב אישי<span class="sr-only"> (נפתח בלשונית חדשה)</span></span></div>
-          <span class="wa-label"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span></span>
-        </a>
-        <a class="contact-item" href="https://wa.link/m4gulk" target="_blank" rel="noopener">
-          <div><strong>MagnetCenter</strong><span>ציוד וחומרים לצלמים<span class="sr-only"> (נפתח בלשונית חדשה)</span></span></div>
-          <span class="wa-label"><svg class="wa" aria-hidden="true" focusable="false"><use href="#wa-icon"/></svg><span lang="en">WhatsApp</span></span>
-        </a>
-        <a class="contact-item" href="tel:0732379090">
-          <div><strong>TalPress</strong><span>פיתוח אתרים ואוטומציות</span></div>
-          <span class="num">073-237-9090</span>
-        </a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer>
